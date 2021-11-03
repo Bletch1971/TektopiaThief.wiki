@@ -1,18 +1,19 @@
 # The Desires of a Thief
-When a thief enters your village they chose a desired item from the list below. The desired item is completely random, but does have a few rules that govern what the thief has access to. These rules include 
+When a thief enters your village they choose a desired item from the list below. The desired item is completely random, but does have a few rules that govern what the thief has access to. These rules include 
 1. The level of the thief - less experienced thieves will take lesser value items, and more experienced thieves will take the higher value items.
 2. The gender of the thief - each gender does have a few specific items they prefer.
 
+### Village Level
 The Number of villagers in your village will determine the level of the thief.
-* 0-19 - level 1
+*  0-19 - level 1
 * 20-29 - level 2
 * 30-39 - level 3
 * 40-49 - level 4
-* 50+ - level 5
+* 50+   - level 5
 
 **Notes**
-1. If a thief flees from a villager to avoid being seen, they may chose a different desire as they may have forgotten what they previously chose.
-2. They will only chose a desire that is available in your storage. So anything that is not available will be skipped when they chose their desire.
+1. If a thief flees from a villager to avoid being seen, they may choose a different desire as they may have forgotten what they previously chose.
+2. They will only choose a desire that is available in your storage. So anything that is not available will be skipped when they choose their desire.
 ***
 
 Here is a list of the desires that the Thief has.
