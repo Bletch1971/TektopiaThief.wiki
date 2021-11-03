@@ -16,6 +16,7 @@ The Number of villagers in your village will determine the level of the thief.
 **Notes**
 1. If a thief flees from a villager to avoid being seen, they may choose a different desire as they may have forgotten what they previously chose.
 2. They will only choose a desire that is available in your storage. So anything that is not available will be skipped when they choose their desire.
+3. Only village items will be desired by the thief. 
 ***
 
 Here is a list of the desires that the Thief has.
