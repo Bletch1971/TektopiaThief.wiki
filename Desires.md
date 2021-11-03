@@ -25,63 +25,63 @@ Here is a list of the desires that the Thief has.
     APPLE             3       1 - 5     Both
     BAKED POTATO      2       2 - 5     Both
     BEEF              1       1 - 5     Male
-    BEETROOT SOUP     1, e -> e.getLevel() > 2));
+    BEETROOT SOUP     1       2 - 5     Both
     BREAD             1       1 - 5     Both
-    CAKE              1, e -> e.getLevel() > 3));
+    CAKE              1       4 - 5     Both
     CHICKEN           1       1 - 5     Female
-    COOKED BEEF       1, e -> e.getLevel() > 1 && e.isMale()));
+    COOKED BEEF       1       2 - 5     Male
     COOKED CHICKEN    1       1 - 5     Female
-    COOKED MUTTON     1, e -> e.getLevel() > 1 && !e.isMale()));
-    COOKED PORKCHOP   1, e -> e.getLevel() > 1));
-    COOKIE            1, e -> e.getLevel() > 3));
-    EGG               1, e -> e.getLevel() < 3));
-    GOLDEN APPLE      1, e -> e.getLevel() > 3 && !e.isMale()));
-    GOLDEN CARROT     1, e -> e.getLevel() > 3 && e.isMale()));
-    MILK BUCKET       1, e -> e.getLevel() > 2));
+    COOKED MUTTON     1       2 - 5     Female
+    COOKED PORKCHOP   1       2 - 5     Both
+    COOKIE            1       4 - 5     Both
+    EGG               1       1 - 2     Both
+    GOLDEN APPLE      1       4 - 5     Female
+    GOLDEN CARROT     1       4 - 5     Male
+    MILK BUCKET       1       3 - 5     Both
     MUTTON            1       1 - 5     Female
     PORKCHOP          1       1 - 5     Male
-    PUMPKIN PIE       1, e -> e.getLevel() > 3));
+    PUMPKIN PIE       1       4 - 5     Both
     SUGAR             1       1 - 5     Both
 
 ## RESOURCES
     Item          Quantity    Level     Gender
     COAL              1       1 - 5     Both
-    DIAMOND           1, e -> e.getLevel() > 3));
+    DIAMOND           1       4 - 5     Both
     GOLD ORE          2       1 - 5     Female
     GOLD INGOT        2       1 - 5     Female
     IRON ORE          2       1 - 5     Male
     IRON INGOT        2       1 - 5     Male
     LOG               3       1 - 5     Both
-    REDSTONE          5, e -> e.getLevel() > 2));
+    REDSTONE          5       3 - 5     Both
     WOOL              1       1 - 5     Both
 
 ## TOOLS
     Item          Quantity    Level     Gender
     BOOK              1       1 - 5     Female
     BUCKET            1       1 - 5     Both
-    PAPER             1, e -> e.getLevel() > 1));
+    PAPER             1       2 - 5     Both
     SHEARS            1       1 - 5     Male
-    IRON AXE          1, e -> e.getLevel() > 1));
-    IRON HOE          1, e -> e.getLevel() > 1));
-    IRON PICKAXE      1, e -> e.getLevel() > 1));
-    IRON SHOVEL       1, e -> e.getLevel() > 1));
-    DIAMOND AXE       1, e -> e.getLevel() > 3));
-    DIAMOND HOE       1, e -> e.getLevel() > 3));
-    DIAMOND PICKAXE   1, e -> e.getLevel() > 3));
-    DIAMOND SHOVEL    1, e -> e.getLevel() > 3));
+    IRON AXE          1       2 - 5     Both
+    IRON HOE          1       2 - 5     Both
+    IRON PICKAXE      1       2 - 5     Both
+    IRON SHOVEL       1       2 - 5     Both
+    DIAMOND AXE       1       4 - 5     Both
+    DIAMOND HOE       1       4 - 5     Both
+    DIAMOND PICKAXE   1       4 - 5     Both
+    DIAMOND SHOVEL    1       4 - 5     Both
 
 ## WEAPONS
     Item          Quantity    Level     Gender
-    IRON SWORD        1, e -> e.getLevel() > 1));
-    DIAMOND SWORD     1, e -> e.getLevel() > 3));
+    IRON SWORD        1       2 - 5     Both
+    DIAMOND SWORD     1       4 - 5     Both
 
 ## ARMOR
     Item          Quantity    Level     Gender
-    IRON HELMET       1, e -> e.getLevel() > 1));
-    IRON CHEST        1, e -> e.getLevel() > 1));
-    IRON LEGGINGS     1, e -> e.getLevel() > 1));
-    IRON BOOTS        1, e -> e.getLevel() > 1));
-    DIAMOND HELMET    1, e -> e.getLevel() > 3));
-    DIAMOND CHEST     1, e -> e.getLevel() > 3));
-    DIAMOND LEGGINGS  1, e -> e.getLevel() > 3));
-    DIAMOND BOOTS     1, e -> e.getLevel() > 3));
+    IRON HELMET       1       2 - 5     Both
+    IRON CHEST        1       2 - 5     Both
+    IRON LEGGINGS     1       2 - 5     Both
+    IRON BOOTS        1       2 - 5     Both
+    DIAMOND HELMET    1       4 - 5     Both
+    DIAMOND CHEST     1       4 - 5     Both
+    DIAMOND LEGGINGS  1       4 - 5     Both
+    DIAMOND BOOTS     1       4 - 5     Both
