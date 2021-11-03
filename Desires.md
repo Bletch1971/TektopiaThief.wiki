@@ -21,62 +21,67 @@ Here is a list of the desires that the Thief has.
     WHEAT             5       1 - 2     Both
 
 ## FOOD
-    APPLE, 3, null));
-    BAKED_POTATO, 2, e -> e.getLevel() > 1));
-    BEEF, 1, e -> e.isMale()));
-    BEETROOT_SOUP, 1, e -> e.getLevel() > 2));
-    BREAD, 1, null));
-    CAKE, 1, e -> e.getLevel() > 3));
-    CHICKEN, 1, e -> !e.isMale()));
-    COOKED_BEEF, 1, e -> e.getLevel() > 1 && e.isMale()));
-    COOKED_CHICKEN, 1, e -> !e.isMale()));
-    COOKED_MUTTON, 1, e -> e.getLevel() > 1 && !e.isMale()));
-    COOKED_PORKCHOP, 1, e -> e.getLevel() > 1));
-    COOKIE, 1, e -> e.getLevel() > 3));
-    EGG, 1, e -> e.getLevel() < 3));
-    GOLDEN_APPLE, 1, e -> e.getLevel() > 3 && !e.isMale()));
-    GOLDEN_CARROT, 1, e -> e.getLevel() > 3 && e.isMale()));
-    MILK_BUCKET, 1, e -> e.getLevel() > 2));
-    MUTTON, 1, e -> !e.isMale()));
-    PORKCHOP, 1, e -> e.isMale()));
-    PUMPKIN_PIE, 1, e -> e.getLevel() > 3));
-    SUGAR, 1, null));
+    Item          Quantity    Level     Gender
+    APPLE             3       1 - 5     Both
+    BAKED POTATO      2       2 - 5     Both
+    BEEF              1       1 - 5     Male
+    BEETROOT SOUP     1, e -> e.getLevel() > 2));
+    BREAD             1       1 - 5     Both
+    CAKE              1, e -> e.getLevel() > 3));
+    CHICKEN           1       1 - 5     Female
+    COOKED BEEF       1, e -> e.getLevel() > 1 && e.isMale()));
+    COOKED CHICKEN    1       1 - 5     Female
+    COOKED MUTTON     1, e -> e.getLevel() > 1 && !e.isMale()));
+    COOKED PORKCHOP   1, e -> e.getLevel() > 1));
+    COOKIE            1, e -> e.getLevel() > 3));
+    EGG               1, e -> e.getLevel() < 3));
+    GOLDEN APPLE      1, e -> e.getLevel() > 3 && !e.isMale()));
+    GOLDEN CARROT     1, e -> e.getLevel() > 3 && e.isMale()));
+    MILK BUCKET       1, e -> e.getLevel() > 2));
+    MUTTON            1       1 - 5     Female
+    PORKCHOP          1       1 - 5     Male
+    PUMPKIN PIE       1, e -> e.getLevel() > 3));
+    SUGAR             1       1 - 5     Both
 
 ## RESOURCES
-    COAL, 1, null));
-    DIAMOND, 1, e -> e.getLevel() > 3));
-    GOLD_ORE, 2, e -> !e.isMale()));
-    GOLD_INGOT, 2, e -> !e.isMale()));
-    IRON_ORE, 2, e -> e.isMale()));
-    IRON_INGOT, 2, e -> e.isMale()));
-    LOG, 3, null));
-    REDSTONE, 5, e -> e.getLevel() > 2));
-    WOOL, 1, null));
+    Item          Quantity    Level     Gender
+    COAL              1       1 - 5     Both
+    DIAMOND           1, e -> e.getLevel() > 3));
+    GOLD ORE          2       1 - 5     Female
+    GOLD INGOT        2       1 - 5     Female
+    IRON ORE          2       1 - 5     Male
+    IRON INGOT        2       1 - 5     Male
+    LOG               3       1 - 5     Both
+    REDSTONE          5, e -> e.getLevel() > 2));
+    WOOL              1       1 - 5     Both
 
 ## TOOLS
-    BOOK, 1, e -> !e.isMale()));
-    BUCKET, 1, null));
-    PAPER, 1, e -> e.getLevel() > 1));
-    SHEARS, 1, e -> e.isMale()));
-    IRON_AXE, 1, e -> e.getLevel() > 1));
-    IRON_HOE, 1, e -> e.getLevel() > 1));
-    IRON_PICKAXE, 1, e -> e.getLevel() > 1));
-    IRON_SHOVEL, 1, e -> e.getLevel() > 1));
-    DIAMOND_AXE, 1, e -> e.getLevel() > 3));
-    DIAMOND_HOE, 1, e -> e.getLevel() > 3));
-    DIAMOND_PICKAXE, 1, e -> e.getLevel() > 3));
-    DIAMOND_SHOVEL, 1, e -> e.getLevel() > 3));
+    Item          Quantity    Level     Gender
+    BOOK              1       1 - 5     Female
+    BUCKET            1       1 - 5     Both
+    PAPER             1, e -> e.getLevel() > 1));
+    SHEARS            1       1 - 5     Male
+    IRON AXE          1, e -> e.getLevel() > 1));
+    IRON HOE          1, e -> e.getLevel() > 1));
+    IRON PICKAXE      1, e -> e.getLevel() > 1));
+    IRON SHOVEL       1, e -> e.getLevel() > 1));
+    DIAMOND AXE       1, e -> e.getLevel() > 3));
+    DIAMOND HOE       1, e -> e.getLevel() > 3));
+    DIAMOND PICKAXE   1, e -> e.getLevel() > 3));
+    DIAMOND SHOVEL    1, e -> e.getLevel() > 3));
 
 ## WEAPONS
-    IRON_SWORD, 1, e -> e.getLevel() > 1));
-    DIAMOND_SWORD, 1, e -> e.getLevel() > 3));
+    Item          Quantity    Level     Gender
+    IRON SWORD        1, e -> e.getLevel() > 1));
+    DIAMOND SWORD     1, e -> e.getLevel() > 3));
 
 ## ARMOR
-    IRON_HELMET, 1, e -> e.getLevel() > 1));
-    IRON_CHESTPLATE, 1, e -> e.getLevel() > 1));
-    IRON_LEGGINGS, 1, e -> e.getLevel() > 1));
-    IRON_BOOTS, 1, e -> e.getLevel() > 1));
-    DIAMOND_HELMET, 1, e -> e.getLevel() > 3));
-    DIAMOND_CHESTPLATE, 1, e -> e.getLevel() > 3));
-    DIAMOND_LEGGINGS, 1, e -> e.getLevel() > 3));
-    DIAMOND_BOOTS, 1, e -> e.getLevel() > 3));
+    Item          Quantity    Level     Gender
+    IRON HELMET       1, e -> e.getLevel() > 1));
+    IRON CHEST        1, e -> e.getLevel() > 1));
+    IRON LEGGINGS     1, e -> e.getLevel() > 1));
+    IRON BOOTS        1, e -> e.getLevel() > 1));
+    DIAMOND HELMET    1, e -> e.getLevel() > 3));
+    DIAMOND CHEST     1, e -> e.getLevel() > 3));
+    DIAMOND LEGGINGS  1, e -> e.getLevel() > 3));
+    DIAMOND BOOTS     1, e -> e.getLevel() > 3));
