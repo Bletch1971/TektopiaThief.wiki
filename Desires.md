@@ -1,5 +1,8 @@
 # The Desires of a Thief
-When a thief enters your village they choose a desired item from the list below. The desired item is completely random, but does have a few rules that govern what the thief has access to. These rules include 
+When a thief enters your village they choose a desired item from the list below. The desired item is completely random, but does have a few rules that govern what the thief has access to. 
+
+### Rules
+The rules of the Thief 
 1. The level of the thief - less experienced thieves will take lesser value items, and more experienced thieves will take the higher value items.
 2. The gender of the thief - each gender does have a few specific items they prefer.
 
