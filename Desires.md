@@ -10,7 +10,9 @@ The Number of villagers in your village will determine the level of the thief.
 * 40-49 - level 4
 * 50+ - level 5
 
-Note: If a thief flees from a villager to avoid being seen, they may chose a different desire as they may have forgotten what they previously chose.
+**Notes**
+1. If a thief flees from a villager to avoid being seen, they may chose a different desire as they may have forgotten what they previously chose.
+2. They will only chose a desire that is available in your storage. So anything that is not available will be skipped when they chose their desire.
 ***
 
 Here is a list of the desires that the Thief has.
