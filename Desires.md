@@ -3,8 +3,7 @@ When a thief enters your village they chose a desired item from the list below. 
 1. The level of the thief - less experienced thieves will take lesser value items, and more experienced thieves will take the higher value items.
 2. The gender of the thief - each gender does have a few specific items they prefer.
 
-The level of your village will determine the level of the thief.
-Number of villagers
+The Number of villagers in your village will determine the level of the thief.
 * 0-19 - level 1
 * 20-29 - level 2
 * 30-39 - level 3
