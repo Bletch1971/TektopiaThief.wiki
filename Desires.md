@@ -30,11 +30,11 @@ Here is a list of the desires that the Thief has.
 
 ## FOOD
     Item          Quantity    Level     Gender
-    APPLE             3       1 - 5     Both
-    BAKED POTATO      2       2 - 5     Both
+    APPLE             4       1 - 5     Both
+    BAKED POTATO      3       2 - 5     Both
     BEEF              1       1 - 5     Male
     BEETROOT SOUP     1       2 - 5     Both
-    BREAD             1       1 - 5     Both
+    BREAD             2       1 - 5     Both
     CAKE              1       4 - 5     Both
     CHICKEN           1       1 - 5     Female
     COOKED BEEF       1       2 - 5     Male
@@ -42,32 +42,34 @@ Here is a list of the desires that the Thief has.
     COOKED MUTTON     1       2 - 5     Female
     COOKED PORKCHOP   1       2 - 5     Both
     COOKIE            1       4 - 5     Both
-    EGG               1       1 - 2     Both
+    EGG               4       1 - 2     Both
     GOLDEN APPLE      1       4 - 5     Female
     GOLDEN CARROT     1       4 - 5     Male
     MILK BUCKET       1       3 - 5     Both
     MUTTON            1       1 - 5     Female
     PORKCHOP          1       1 - 5     Male
     PUMPKIN PIE       1       4 - 5     Both
-    SUGAR             1       1 - 5     Both
+    SUGAR             5       1 - 5     Both
 
 ## RESOURCES
     Item          Quantity    Level     Gender
-    COAL              1       1 - 5     Both
+    COAL              5       1 - 5     Both
     DIAMOND           1       4 - 5     Both
+    FEATHER           5       1 - 5     Both
     GOLD ORE          2       1 - 5     Female
     GOLD INGOT        2       1 - 5     Female
     IRON ORE          2       1 - 5     Male
     IRON INGOT        2       1 - 5     Male
+    LEATHER           4       1 - 5     Both
     LOG               3       1 - 5     Both
     REDSTONE          5       3 - 5     Both
-    WOOL              1       1 - 5     Both
+    WOOL              2       1 - 5     Both
 
 ## TOOLS
     Item          Quantity    Level     Gender
     BOOK              1       1 - 5     Female
     BUCKET            1       1 - 5     Both
-    PAPER             1       2 - 5     Both
+    PAPER             4       2 - 5     Both
     SHEARS            1       1 - 5     Male
     IRON AXE          1       2 - 5     Both
     IRON HOE          1       2 - 5     Both
